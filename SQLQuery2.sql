@@ -81,15 +81,15 @@ values ('Banco de dados', 'Banco de dados relacional', 40),
 ('Projeto Integrado III', 'Projeto Integrado III', 30),
 ('Arquitetura de Microprocessadores II', 'Arquitetura de microprocessadores parte 2', 60)
 
-insert into Disciplina_Matricula(id_matricula, id_disciplina, nota1, nota2, sub, faltas, media)
-values (1,4,10,10,null ,0, 10),
-(1,2,5,7,9,3,6),
-(1,6,4,9,9,0,9),
-(2,3, 1, 10, 6, 5, 8),
-(2,7, 10,4,null,8, 7),
-(2,6,5,8,null,2,6.5),
-(3,4,7,8,9,0,8.5),
-(3,5,10,10,null,0,10)
+insert into Disciplina_Matricula(id_matricula, id_disciplina, nota1, nota2, sub, faltas, media, situacao)
+values (1,4,10,10,null ,0, 10, 'aprovado'),
+(1,2,5,7,9,3,6, 'Reprovado'),
+(1,6,4,9,9,0,9, 'aprovado'),
+(2,3, 1, 10, 6, 5, 8, 'aprovado'),
+(2,7, 10,4,null,8, 7, 'aprovado'),
+(2,6,5,8,null,2,6.5, 'aprovado'),
+(3,4,7,8,9,0,8.5, 'aprovado'),
+(3,5,10,10,null,0,10, 'aprovado')
 
 Select 
 	a.ra as RA, 
